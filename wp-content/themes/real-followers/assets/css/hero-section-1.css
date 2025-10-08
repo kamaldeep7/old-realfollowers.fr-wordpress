@@ -1,0 +1,81 @@
+/* Hero Section 1 Styles */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&family=Cookie&display=swap');
+
+#go-pricing-table-3528 .gw-go-col-wrap {
+    min-width: 150px;
+}
+
+#go-pricing-table-3528 .gw-go-col-inner {
+    border-radius: 7px;
+}
+
+#go-pricing-table-3528 ul.gw-go-body,
+#go-pricing-table-3528 ul.gw-go-body li {
+    border: none !important;
+    padding-top: 1px;
+}
+
+#go-pricing-table-3528 ul.gw-go-body li .gw-go-body-cell {
+    padding-top: 1px;
+}
+
+#go-pricing-table-3528 ul.gw-go-body {
+    padding-bottom: 1px;
+}
+
+#go-pricing-table-3528 .gw-go-tooltip-content {
+    background-color: #9d9d9d;
+    color: #333333;
+    max-width: 160px;
+}
+
+#go-pricing-table-3528 .gw-go-tooltip:before {
+    border-top-color: #9d9d9d;
+}
+
+/* Common column styles */
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-header,
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"].gw-go-hover .gw-go-header-bottom,
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-body li .gw-go-body-cell:before,
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-btn {
+    background-color: #6F83B6;
+}
+
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-price-wrap span,
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-coinf div,
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-coinb div {
+    color: #6F83B6;
+}
+
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-header h3 {
+    font: 700 28px/1.2 'Raleway', sans-serif !important;
+}
+
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-price-wrap > span {
+    font: 48px/40px 'Raleway', sans-serif !important;
+}
+
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-price-wrap small {
+    font: 26px/40px 'Cookie', cursive !important;
+}
+
+#go-pricing-table-3528 [class*="gw-go-col-wrap-"] .gw-go-body li {
+    font: 14px/1.4 'Raleway', sans-serif !important;
+}
+
+/* Responsive styles */
+@media (min-width: 480px) and (max-width: 767px) {
+    #go-pricing-table-3528 .gw-go-col-wrap {
+        width: 50%;
+    }
+}
+
+@media (max-width: 479px) {
+    #go-pricing-table-3528 .gw-go-col-wrap {
+        width: 100%;
+    }
+}
+
+#go-pricing-table-3528 .gw-go {
+    visibility: visible;
+}

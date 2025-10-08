@@ -1,0 +1,240 @@
+
+/* START - social media banner css */
+#wpsm_accordion_4877 .wpsm_panel-heading {
+    padding: 0px !important;
+}
+
+#wpsm_accordion_4877 .wpsm_panel-title {
+    margin: 0px !important;
+    text-transform: none !important;
+    line-height: 1 !important;
+}
+
+#wpsm_accordion_4877 .wpsm_panel-title a {
+    text-decoration: none;
+    overflow: hidden;
+    display: block;
+    padding: 0px;
+    font-size: 18px !important;
+    font-family: Open Sans !important;
+    color: #444444 !important;
+    border-bottom: 0px !important;
+}
+
+#wpsm_accordion_4877 .wpsm_panel-title a:focus {
+    outline: 0px !important;
+}
+
+#wpsm_accordion_4877 .wpsm_panel-title a:hover,
+#wpsm_accordion_4877 .wpsm_panel-title a:focus {
+    color: #444444 !important;
+}
+
+#wpsm_accordion_4877 .acc-a {
+    color: #444444 !important;
+    background-color: #e8e8e8 !important;
+    border-color: #ddd;
+}
+
+#wpsm_accordion_4877 .wpsm_panel-default>.wpsm_panel-heading {
+    color: #444444 !important;
+    background-color: #e8e8e8 !important;
+    border-color: #e8e8e8 !important;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+#wpsm_accordion_4877 .wpsm_panel-default {
+    border: 1px solid transparent !important;
+}
+
+#wpsm_accordion_4877 {
+    margin-bottom: 20px;
+    overflow: hidden;
+    float: none;
+    width: 100%;
+    display: block;
+}
+
+#wpsm_accordion_4877 .ac_title_class {
+    display: block;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#wpsm_accordion_4877 .wpsm_panel {
+    overflow: hidden;
+    -webkit-box-shadow: 0 0px 0px rgba(0, 0, 0, .05);
+    box-shadow: 0 0px 0px rgba(0, 0, 0, .05);
+    border-radius: 4px;
+}
+
+#wpsm_accordion_4877 .wpsm_panel+.wpsm_panel {
+    margin-top: 5px;
+}
+
+#wpsm_accordion_4877 .wpsm_panel-body {
+    background-color: #ffffff !important;
+    color: #555555 !important;
+    border-top-color: #e8e8e8 !important;
+    font-size: 14px !important;
+    font-family: Open Sans !important;
+    overflow: hidden;
+    border: 2px solid #e8e8e8 !important;
+}
+
+#wpsm_accordion_4877 .ac_open_cl_icon {
+    background-color: #e8e8e8 !important;
+    color: #444444 !important;
+    float: right !important;
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+    line-height: 1.0 !important;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    display: inline-block !important;
+}
+
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+    #go-pricing-table-4853 .gw-go-col-wrap {
+    width: 50%;
+    }
+}
+
+@media only screen and (max-width: 479px) {
+    #go-pricing-table-4853 .gw-go-col-wrap {
+    width: 100%;
+    }
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap {
+    min-width: 150px;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap {
+    max-width: 300px;
+}
+
+#go-pricing-table-4853 .gw-go-col-inner {
+    border-radius: 0 0 0 0;
+}
+
+#go-pricing-table-4853 .gw-go-col-inner {
+    border: none;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap {
+    margin-left: 0;
+}
+
+#go-pricing-table-4853 ul.gw-go-body,
+#go-pricing-table-4853 ul.gw-go-body li {
+    border: none !important;
+    padding-top: 1px;
+}
+
+#go-pricing-table-4853 ul.gw-go-body li .gw-go-body-cell {
+    padding-top: 1px;
+}
+
+#go-pricing-table-4853 ul.gw-go-body {
+    padding-bottom: 1px;
+}
+
+#go-pricing-table-4853 .gw-go-tooltip-content {
+    background-color: #9d9d9d;
+    color: #333333;
+    max-width: 160px;
+}
+
+#go-pricing-table-4853 .gw-go-tooltip:before {
+    border-top-color: #9d9d9d;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-0 .gw-go-header,
+#go-pricing-table-4853 .gw-go-col-wrap-0 .gw-go-body li .gw-go-body-cell:before,
+#go-pricing-table-4853 .gw-go-col-wrap-0 .gw-go-btn {
+    background-color: #3B589C;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-0 .gw-go-coinf div,
+#go-pricing-table-4853 .gw-go-col-wrap-0 .gw-go-coinb div,
+#go-pricing-table-4853 .gw-go-col-wrap-0 .gw-go-body li {
+    color: #3B589C;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-0 .gw-go-header h3 {
+    font-size: 16px !important;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-0 .gw-go-body li[data-row-index="0"] {
+    font-size: 16px !important;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-1 .gw-go-header,
+#go-pricing-table-4853 .gw-go-col-wrap-1 .gw-go-body li .gw-go-body-cell:before,
+#go-pricing-table-4853 .gw-go-col-wrap-1 .gw-go-btn {
+    background-color: #5EAADE;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-1 .gw-go-coinf div,
+#go-pricing-table-4853 .gw-go-col-wrap-1 .gw-go-coinb div,
+#go-pricing-table-4853 .gw-go-col-wrap-1 .gw-go-body li {
+    color: #5EAADE;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-1 .gw-go-header h3 {
+    font-size: 16px !important;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-1 .gw-go-body li[data-row-index="0"] {
+    font-size: 16px !important;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-2 .gw-go-header,
+#go-pricing-table-4853 .gw-go-col-wrap-2 .gw-go-body li .gw-go-body-cell:before,
+#go-pricing-table-4853 .gw-go-col-wrap-2 .gw-go-btn {
+    background-color: #EE2829;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-2 .gw-go-coinf div,
+#go-pricing-table-4853 .gw-go-col-wrap-2 .gw-go-coinb div,
+#go-pricing-table-4853 .gw-go-col-wrap-2 .gw-go-body li {
+    color: #EE2829;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-2 .gw-go-header h3 {
+    font-size: 16px !important;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-2 .gw-go-body li[data-row-index="0"] {
+    font-size: 16px !important;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-3 .gw-go-header,
+#go-pricing-table-4853 .gw-go-col-wrap-3 .gw-go-body li .gw-go-body-cell:before,
+#go-pricing-table-4853 .gw-go-col-wrap-3 .gw-go-btn {
+    background-color: #D3C1AD;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-3 .gw-go-coinf div,
+#go-pricing-table-4853 .gw-go-col-wrap-3 .gw-go-coinb div,
+#go-pricing-table-4853 .gw-go-col-wrap-3 .gw-go-body li {
+    color: #D3C1AD;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-3 .gw-go-header h3 {
+    font-size: 16px !important;
+}
+
+#go-pricing-table-4853 .gw-go-col-wrap-3 .gw-go-body li[data-row-index="0"] {
+    font-size: 16px !important;
+}
+
+#go-pricing-table-4853 .gw-go {
+    visibility: visible;
+}
+/* END - social media banner css */
+  

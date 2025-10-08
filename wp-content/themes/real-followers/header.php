@@ -82,7 +82,7 @@
         </style>
 
         <style data-type="vc_shortcodes-custom-css">
-            .vc_custom_1466272084413 {
+            .vc_custom {
                 padding-top: 40px !important;
                 padding-bottom: 5px !important;
                 background: #fbfbfc url(<?php echo esc_url(get_template_directory_uri() . '/assets/images/geteasylikesbackground_bg.png'); ?>) !important;
