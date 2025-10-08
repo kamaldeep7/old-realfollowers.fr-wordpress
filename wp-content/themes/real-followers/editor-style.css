@@ -60,17 +60,9 @@ body.block-editor-block-preview__container,
     height: 40px;
 }
 
-/* Responsive styles */
-@media (max-width: 1024px) {
-    .wpb_column {
-        flex: 0 0 50%;
-        max-width: 50%;
-    }
-}
-
-@media (max-width: 767px) {
+/* @media (max-width: 767px) { */
     .wpb_column {
         flex: 0 0 100%;
         max-width: 100%;
     }
-}
+/* } */
