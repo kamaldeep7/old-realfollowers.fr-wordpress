@@ -69,7 +69,7 @@ function real_followers_register_social_media_section() {
                                         <ul class="gw-go-body">
                                           <li data-row-index="0">
                                             <div class="gw-go-body-cell"><br><a
-                                                href="/acheter-des-fans-facebook/">
+                                                href="' . esc_url(home_url('/acheter-des-fans-facebook/')) . '">
                                                 <h2 style="font-size:16px; font-weight:normal; color:#3B589C">Acheter
                                                   des Fans Facebook</h2>
                                               </a><br></div>
@@ -87,7 +87,7 @@ function real_followers_register_social_media_section() {
                                         <ul class="gw-go-body">
                                           <li data-row-index="0">
                                             <div class="gw-go-body-cell"><br><a
-                                                href="/acheter-des-followers-twitter/">
+                                                href="' . esc_url(home_url('/acheter-des-followers-twitter/')) . '">
                                                 <h2 style="font-size:16px; font-weight:normal; color:#5EAADE">Acheter
                                                   des Followers Twitter</h2>
                                               </a><br></div>
@@ -106,7 +106,7 @@ function real_followers_register_social_media_section() {
                                         <ul class="gw-go-body">
                                           <li data-row-index="0">
                                             <div class="gw-go-body-cell"><br><a
-                                                href="/acheter-des-vues-youtube/">
+                                                href="' . esc_url(home_url('/acheter-des-vues-youtube/')) . '">
                                                 <h2 style="font-size:16px; font-weight:normal; color:#EE2829">Acheter des Vues Youtube</h2>
                                               </a><br></div>
                                           </li>
@@ -125,7 +125,7 @@ function real_followers_register_social_media_section() {
                                         <ul class="gw-go-body">
                                           <li data-row-index="0">
                                             <div class="gw-go-body-cell"><br>
-                                              <a href="/acheter-des-followers-instagram/">
+                                              <a href="' . esc_url(home_url('/acheter-des-followers-instagram/')) . '">
                                                 <h2 style="font-size:15px; font-weight:normal; color:#D3C1AD">Acheter des Followers Instagram</h2>
                                               </a>
                                               <br>

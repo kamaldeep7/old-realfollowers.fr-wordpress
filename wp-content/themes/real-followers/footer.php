@@ -39,9 +39,9 @@
 															<div class="textwidget">
 																<span style="color:#ffffff">Voici quelques liens qui pourront vous être utiles:</span>
 																<br><br>
-																<a href="/faq">Foire Aux Questions</a><br>
-																<a href="/contact">Nous contactez</a><br>
-																<a href="/blog">Blog</a>
+																<a href="<?php echo esc_url(home_url('/faq')); ?>">Foire Aux Questions</a><br>
+																<a href="<?php echo esc_url(home_url('/contact')); ?>">Nous contactez</a><br>
+																<a href="<?php echo esc_url(home_url('/blog')); ?>">Blog</a>
 															</div>
 														</div>
 													</div>

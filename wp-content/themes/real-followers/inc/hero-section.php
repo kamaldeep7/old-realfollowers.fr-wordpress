@@ -80,7 +80,7 @@ function real_followers_register_hero_pattern() {
                                             <div class="gw-go-footer" style="height: 54px;">
                                               <div class="gw-go-footer-rows">
                                                 <div class="gw-go-footer-row" data-row-index="0">
-                                                  <div class="gw-go-footer-row-inner"><a href="/produit/500-fans-facebook/" class="gw-go-btn gw-go-btn-large">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commander&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></div>
+                                                  <div class="gw-go-footer-row-inner"><a href="' . esc_url(home_url('/')) . '" class="gw-go-btn gw-go-btn-large">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commander&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></div>
                                                 </div>
                                               </div>
                                             </div>
@@ -111,7 +111,7 @@ function real_followers_register_hero_pattern() {
                                             <div class="gw-go-footer" style="height: 54px;">
                                               <div class="gw-go-footer-rows">
                                                 <div class="gw-go-footer-row" data-row-index="0">
-                                                  <div class="gw-go-footer-row-inner"><a href="/produit/1000-followers-twitter/" class="gw-go-btn gw-go-btn-large">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commander&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></div>
+                                                  <div class="gw-go-footer-row-inner"><a href="' . esc_url(home_url('/')) . '" class="gw-go-btn gw-go-btn-large">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commander&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></div>
                                                 </div>
                                               </div>
                                             </div>
@@ -142,7 +142,7 @@ function real_followers_register_hero_pattern() {
                                             <div class="gw-go-footer" style="height: 54px;">
                                               <div class="gw-go-footer-rows">
                                                 <div class="gw-go-footer-row" data-row-index="0">
-                                                  <div class="gw-go-footer-row-inner"><a href="/produit/1000-vues-youtube/" class="gw-go-btn gw-go-btn-large">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commander&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></div>
+                                                  <div class="gw-go-footer-row-inner"><a href="' . esc_url(home_url('/')) . '" class="gw-go-btn gw-go-btn-large">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commander&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></div>
                                                 </div>
                                               </div>
                                             </div>
@@ -175,7 +175,7 @@ function real_followers_register_hero_pattern() {
                                               <div class="gw-go-footer-rows">
                                                 <div class="gw-go-footer-row" data-row-index="0">
                                                   <div class="gw-go-footer-row-inner">
-                                                    <a href="/produit/2500-followers-instagram/" class="gw-go-btn gw-go-btn-large">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commander&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
+                                                    <a href="' . esc_url(home_url('/')) . '" class="gw-go-btn gw-go-btn-large">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Commander&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
                                                   </div>
                                                 </div>
                                               </div>

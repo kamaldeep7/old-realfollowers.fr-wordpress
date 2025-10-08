@@ -20,7 +20,7 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'mysite_db' );
+define( 'DB_NAME', 'old-realfollowers-wordpress' );
 
 /** Database username */
 define( 'DB_USER', 'root' );

@@ -235,7 +235,7 @@
                                         <nav class="mkdf-main-menu mkdf-drop-down mkdf-default-nav">
                                             <ul id="menu-main-menu-2" class="clearfix">
                                                 <li id="nav-menu-item-3414" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                    <a href="#">
+                                                    <a href="<?php echo esc_url(home_url('/')); ?>">
                                                         <span class="item_outer">
                                                             <span class="item_inner">
                                                                 <span class="menu_icon_wrapper">
@@ -251,43 +251,43 @@
                                                         <div class="inner">
                                                             <ul>
                                                                 <li id="nav-menu-item-3427" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children sub">
-                                                                    <a href="#"><span class="item_outer"><span class="item_inner"><span class="item_text">POUR PAGE</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">POUR PAGE</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
                                                                     <ul>
                                                                         <li id="nav-menu-item-3642" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                            <a href="/acheter-des-fans-facebook/"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans Réels &amp; Actifs</span></span><span class="plus"></span></span></a>
+                                                                            <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans Réels &amp; Actifs</span></span><span class="plus"></span></span></a>
                                                                         </li>
                                                                         <li id="nav-menu-item-4712" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                            <a href="/acheter-des-fans-facebook-francais/"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans 100% Français</span></span><span class="plus"></span></span></a>
+                                                                            <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook-francais/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans 100% Français</span></span><span class="plus"></span></span></a>
                                                                         </li>
                                                                         <li id="nav-menu-item-4711" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                            <a href="/acheter-des-fans-facebook-europeens/"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans 100% Européens</span></span><span class="plus"></span></span></a>
+                                                                            <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook-europeens/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans 100% Européens</span></span><span class="plus"></span></span></a>
                                                                         </li>
                                                                         <li id="nav-menu-item-4352" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                            <a href="/acheter-des-revues-facebook-5-etoiles/"><span class="item_outer"><span class="item_inner"><span class="item_text">Notes 5 Etoiles</span></span><span class="plus"></span></span></a>
+                                                                            <a href="<?php echo esc_url(home_url('/acheter-des-revues-facebook-5-etoiles/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Notes 5 Etoiles</span></span><span class="plus"></span></span></a>
                                                                         </li>
                                                                     </ul>
                                                                 </li>
 
                                                                 <li id="nav-menu-item-3429" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children sub">
-                                                                    <a href="#"><span class="item_outer"><span class="item_inner"><span class="item_text">PHOTO/POST/VIDEO</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">PHOTO/POST/VIDEO</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
                                                                     <ul>
                                                                         <li id="nav-menu-item-4354" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                            <a href="/acheter-des-likes-facebook/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes Réels</span></span><span class="plus"></span></span></a>
+                                                                            <a href="<?php echo esc_url(home_url('/acheter-des-likes-facebook/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes Réels</span></span><span class="plus"></span></span></a>
                                                                         </li>
                                                                         <li id="nav-menu-item-4359" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                            <a href="/acheter-des-vues-facebook/"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues Vidéo (Réels)</span></span><span class="plus"></span></span></a>
+                                                                            <a href="<?php echo esc_url(home_url('/acheter-des-vues-facebook/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues Vidéo (Réels)</span></span><span class="plus"></span></span></a>
                                                                         </li>
                                                                         <li id="nav-menu-item-4357" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                            <a href="/acheter-des-partages-facebook/"><span class="item_outer"><span class="item_inner"><span class="item_text">Partage (Réels)</span></span><span class="plus"></span></span></a>
+                                                                            <a href="<?php echo esc_url(home_url('/acheter-des-partages-facebook/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Partages</span></span><span class="plus"></span></span></a>
                                                                         </li>
                                                                     </ul>
                                                                 </li>
 
                                                                 <li id="nav-menu-item-3436" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children sub">
-                                                                    <a href="#"><span class="item_outer"><span class="item_inner"><span class="item_text">POUR SITE INTERNET</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">POUR SITE INTERNET</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
                                                                     <ul>
                                                                         <li id="nav-menu-item-4350" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                            <a href="/acheter-likes-facebook-site/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes (Compteur pour Site)</span></span><span class="plus"></span></span></a>
+                                                                            <a href="<?php echo esc_url(home_url('/acheter-likes-facebook-site/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes (Compteur pour Site)</span></span><span class="plus"></span></span></a>
                                                                         </li>
                                                                     </ul>
                                                                 </li>
@@ -297,18 +297,18 @@
                                                 </li>
 
                                                 <li id="nav-menu-item-3415" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                    <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-twitter"></i></span><span class="item_text">Twitter</span></span><span class="plus"></span></span></a>
+                                                    <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-twitter"></i></span><span class="item_text">Twitter</span></span><span class="plus"></span></span></a>
                                                     <div class="second" style="height: 0px;">
                                                         <div class="inner">
                                                             <ul>
                                                                 <li id="nav-menu-item-4360" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-followers-twitter/"><span class="item_outer"><span class="item_inner"><span class="item_text">Followers</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-followers-twitter/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Followers</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                                 <li id="nav-menu-item-4361" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-retweets-twitter/"><span class="item_outer"><span class="item_inner"><span class="item_text">Retweets</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-retweets-twitter/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Retweets</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                                 <li id="nav-menu-item-4362" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-likes-twitter/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-likes-twitter/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                             </ul>
                                                         </div>
@@ -316,18 +316,18 @@
                                                 </li>
 
                                                 <li id="nav-menu-item-3416" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                    <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-instagram"></i></span><span class="item_text">Instagram</span></span><span class="plus"></span></span></a>
+                                                    <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-instagram"></i></span><span class="item_text">Instagram</span></span><span class="plus"></span></span></a>
                                                     <div class="second" style="height: 0px;">
                                                         <div class="inner">
                                                             <ul>
                                                                 <li id="nav-menu-item-4364" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-followers-instagram/"><span class="item_outer"><span class="item_inner"><span class="item_text">Followers</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-followers-instagram/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Followers</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                                 <li id="nav-menu-item-4365" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-likes-instagram/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-likes-instagram/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                                 <li id="nav-menu-item-4367" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-commentaires-instagram/"><span class="item_outer"><span class="item_inner"><span class="item_text">Commentaires</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-commentaires-instagram/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Commentaires</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                             </ul>
                                                         </div>
@@ -335,18 +335,18 @@
                                                 </li>
 
                                                 <li id="nav-menu-item-3417" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                    <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-youtube"></i></span><span class="item_text">Youtube</span></span><span class="plus"></span></span></a>
+                                                    <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-youtube"></i></span><span class="item_text">Youtube</span></span><span class="plus"></span></span></a>
                                                     <div class="second" style="height: 0px;">
                                                         <div class="inner">
                                                             <ul>
                                                                 <li id="nav-menu-item-4374" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-vues-youtube/"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-vues-youtube/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                                 <li id="nav-menu-item-4372" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-likes-youtube/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-likes-youtube/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                                 <li id="nav-menu-item-4371" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                    <a href="/acheter-des-abonnes-youtube/"><span class="item_outer"><span class="item_inner"><span class="item_text">Abonnés</span></span><span class="plus"></span></span></a>
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-abonnes-youtube/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Abonnés</span></span><span class="plus"></span></span></a>
                                                                 </li>
                                                             </ul>
                                                         </div>
@@ -354,18 +354,20 @@
                                                 </li>
 
                                                 <li id="nav-menu-item-3419" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                    <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-vimeo"></i></span><span class="item_text">Vimeo</span></span><span class="plus"></span></span></a>
+                                                    <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-vimeo"></i></span><span class="item_text">Vimeo</span></span><span class="plus"></span></span></a>
                                                     <div class="second" style="height: 0px;">
                                                         <div class="inner">
                                                             <ul>
-                                                                <li id="nav-menu-item-4375" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="/acheter-des-vues-vimeo/"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues</span></span><span class="plus"></span></span></a></li>
+                                                                <li id="nav-menu-item-4375" class="menu-item menu-item-type-post_type menu-item-object-page">
+                                                                    <a href="<?php echo esc_url(home_url('/acheter-des-vues-vimeo/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues</span></span><span class="plus"></span></span></a>
+                                                                </li>
                                                             </ul>
                                                         </div>
                                                     </div>
                                                 </li>
 
                                                 <li id="nav-menu-item-3412" class="menu-item menu-item-type-post_type menu-item-object-page mkdf-menu-item-with-icon narrow">
-                                                    <a href="/my-account/"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="menu_icon fa-sign-in fa"></i></span><span class="item_text">Mon Compte</span></span><span class="plus"></span></span></a>
+                                                    <a href="<?php echo esc_url(home_url('/my-account/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="menu_icon fa-sign-in fa"></i></span><span class="item_text">Mon Compte</span></span><span class="plus"></span></span></a>
                                                 </li>
                                             </ul>
                                         </nav>
@@ -377,7 +379,7 @@
                                                         <div class="mkdf-shopping-cart-outer">
                                                             <div class="mkdf-shopping-cart-inner">
                                                                 <div class="mkdf-shopping-cart-header">
-                                                                    <a class="mkdf-header-cart" href="/cart/">
+                                                                    <a class="mkdf-header-cart" href="<?php echo esc_url(home_url('/cart/')); ?>">
                                                                         <span class="mkdf-cart-icon"></span> <span class="mkdf-cart-count">0</span>
                                                                     </a>
                                                                     <div class="mkdf-shopping-cart-dropdown">
@@ -420,48 +422,48 @@
                                             <nav class="mkdf-main-menu mkdf-drop-down mkdf-sticky-nav">
                                                 <ul id="menu-main-menu-3" class="clearfix">
                                                     <li id="sticky-nav-menu-item-3414" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                        <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-facebook"></i></span><span class="item_text">Facebook</span></span><span class="plus"></span></span></a>
+                                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-facebook"></i></span><span class="item_text">Facebook</span></span><span class="plus"></span></span></a>
                                                         <div class="second" style="height: 0px;">
                                                             <div class="inner">
                                                                 <ul>
                                                                     <li id="sticky-nav-menu-item-3427" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children sub">
-                                                                        <a href="#"><span class="item_outer"><span class="item_inner"><span class="item_text">POUR PAGE</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">POUR PAGE</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
                                                                         <ul>
                                                                             <li id="sticky-nav-menu-item-3642" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                                <a href="/acheter-des-fans-facebook/"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans Réels &amp; Actifs</span></span><span class="plus"></span></span></a>
+                                                                                <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans Réels &amp; Actifs</span></span><span class="plus"></span></span></a>
                                                                             </li>
                                                                             <li id="sticky-nav-menu-item-4712" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                                <a href="/acheter-des-fans-facebook-francais/"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans 100% Français</span></span><span class="plus"></span></span></a>
+                                                                                <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook-francais/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans 100% Français</span></span><span class="plus"></span></span></a>
                                                                             </li>
                                                                             <li id="sticky-nav-menu-item-4711" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                                <a href="/acheter-des-fans-facebook-europeens/"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans 100% Européens</span></span><span class="plus"></span></span></a>
+                                                                                <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook-europeens/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Fans 100% Européens</span></span><span class="plus"></span></span></a>
                                                                             </li>
                                                                             <li id="sticky-nav-menu-item-4352" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                                <a href="/acheter-des-revues-facebook-5-etoiles/"><span class="item_outer"><span class="item_inner"><span class="item_text">Notes 5 Etoiles</span></span><span class="plus"></span></span></a>
+                                                                                <a href="<?php echo esc_url(home_url('/acheter-des-revues-facebook-5-etoiles/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Notes 5 Etoiles</span></span><span class="plus"></span></span></a>
                                                                             </li>
                                                                         </ul>
                                                                     </li>
 
                                                                     <li id="sticky-nav-menu-item-3429" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children sub">
-                                                                        <a href="#"><span class="item_outer"><span class="item_inner"><span class="item_text">PHOTO/POST/VIDEO</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">PHOTO/POST/VIDEO</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
                                                                         <ul>
                                                                             <li id="sticky-nav-menu-item-4354" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                                <a href="/acheter-des-likes-facebook/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes Réels</span></span><span class="plus"></span></span></a>
+                                                                                <a href="<?php echo esc_url(home_url('/acheter-des-likes-facebook/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes Réels</span></span><span class="plus"></span></span></a>
                                                                             </li>
                                                                             <li id="sticky-nav-menu-item-4359" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                                <a href="/acheter-des-vues-facebook/"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues Vidéo (Réels)</span></span><span class="plus"></span></span></a>
+                                                                                <a href="<?php echo esc_url(home_url('/acheter-des-vues-facebook/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues Vidéo (Réels)</span></span><span class="plus"></span></span></a>
                                                                             </li>
                                                                             <li id="sticky-nav-menu-item-4357" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                                <a href="/acheter-des-partages-facebook/"><span class="item_outer"><span class="item_inner"><span class="item_text">Partage (Réels)</span></span><span class="plus"></span></span></a>
+                                                                                <a href="<?php echo esc_url(home_url('/acheter-des-partages-facebook/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Partages</span></span><span class="plus"></span></span></a>
                                                                             </li>
                                                                         </ul>
                                                                     </li>
 
                                                                     <li id="sticky-nav-menu-item-3436" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children sub">
-                                                                        <a href="#"><span class="item_outer"><span class="item_inner"><span class="item_text">POUR SITE INTERNET</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">POUR SITE INTERNET</span></span><span class="plus"></span><i class="mkd_menu_arrow fa fa-angle-right"></i></span></a>
                                                                         <ul>
                                                                             <li id="sticky-nav-menu-item-4350" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                                <a href="/acheter-likes-facebook-site/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes (Compteur pour Site)</span></span><span class="plus"></span></span></a>
+                                                                                <a href="<?php echo esc_url(home_url('/acheter-likes-facebook-site/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes (Compteur pour Site)</span></span><span class="plus"></span></span></a>
                                                                             </li>
                                                                         </ul>
                                                                     </li>
@@ -471,18 +473,18 @@
                                                     </li>
 
                                                     <li id="sticky-nav-menu-item-3415" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                        <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-twitter"></i></span><span class="item_text">Twitter</span></span><span class="plus"></span></span></a>
+                                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-twitter"></i></span><span class="item_text">Twitter</span></span><span class="plus"></span></span></a>
                                                         <div class="second" style="height: 0px;">
                                                             <div class="inner">
                                                                 <ul>
                                                                     <li id="sticky-nav-menu-item-4360" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-followers-twitter/"><span class="item_outer"><span class="item_inner"><span class="item_text">Followers</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-followers-twitter/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Followers</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                     <li id="sticky-nav-menu-item-4361" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-retweets-twitter/"><span class="item_outer"><span class="item_inner"><span class="item_text">Retweets</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-retweets-twitter/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Retweets</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                     <li id="sticky-nav-menu-item-4362" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-likes-twitter/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-likes-twitter/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                 </ul>
                                                             </div>
@@ -490,18 +492,18 @@
                                                     </li>
 
                                                     <li id="sticky-nav-menu-item-3416" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                        <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-instagram"></i></span><span class="item_text">Instagram</span></span><span class="plus"></span></span></a>
+                                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-instagram"></i></span><span class="item_text">Instagram</span></span><span class="plus"></span></span></a>
                                                         <div class="second" style="height: 0px;">
                                                             <div class="inner">
                                                                 <ul>
                                                                     <li id="sticky-nav-menu-item-4364" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-followers-instagram/"><span class="item_outer"><span class="item_inner"><span class="item_text">Followers</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-followers-instagram/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Followers</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                     <li id="sticky-nav-menu-item-4365" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-likes-instagram/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-likes-instagram/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                     <li id="sticky-nav-menu-item-4367" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-commentaires-instagram/"><span class="item_outer"><span class="item_inner"><span class="item_text">Commentaires</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-commentaires-instagram/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Commentaires</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                 </ul>
                                                             </div>
@@ -509,18 +511,18 @@
                                                     </li>
 
                                                     <li id="sticky-nav-menu-item-3417" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                        <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-youtube"></i></span><span class="item_text">Youtube</span></span><span class="plus"></span></span></a>
+                                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-youtube"></i></span><span class="item_text">Youtube</span></span><span class="plus"></span></span></a>
                                                         <div class="second" style="height: 0px;">
                                                             <div class="inner">
                                                                 <ul>
                                                                     <li id="sticky-nav-menu-item-4374" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-vues-youtube/"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-vues-youtube/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                     <li id="sticky-nav-menu-item-4372" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-likes-youtube/"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-likes-youtube/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Likes</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                     <li id="sticky-nav-menu-item-4371" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-abonnes-youtube/"><span class="item_outer"><span class="item_inner"><span class="item_text">Abonnés</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-abonnes-youtube/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Abonnés</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                 </ul>
                                                             </div>
@@ -528,12 +530,12 @@
                                                     </li>
 
                                                     <li id="sticky-nav-menu-item-3419" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children mkdf-menu-item-with-icon has_sub narrow">
-                                                        <a href="#"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-vimeo"></i></span><span class="item_text">Vimeo</span></span><span class="plus"></span></span></a>
+                                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="fa-brands fa-square-vimeo"></i></span><span class="item_text">Vimeo</span></span><span class="plus"></span></span></a>
                                                         <div class="second" style="height: 0px;">
                                                             <div class="inner">
                                                                 <ul>
                                                                     <li id="sticky-nav-menu-item-4375" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                                        <a href="/acheter-des-vues-vimeo/"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues</span></span><span class="plus"></span></span></a>
+                                                                        <a href="<?php echo esc_url(home_url('/acheter-des-vues-vimeo/')); ?>"><span class="item_outer"><span class="item_inner"><span class="item_text">Vues</span></span><span class="plus"></span></span></a>
                                                                     </li>
                                                                 </ul>
                                                             </div>
@@ -541,7 +543,7 @@
                                                     </li>
 
                                                     <li id="sticky-nav-menu-item-3412" class="menu-item menu-item-type-post_type menu-item-object-page mkdf-menu-item-with-icon narrow">
-                                                        <a href="/my-account/"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="menu_icon fa-sign-in fa"></i></span><span class="item_text">Mon Compte</span></span><span class="plus"></span></span></a>
+                                                        <a href="<?php echo esc_url(home_url('/my-account/')); ?>"><span class="item_outer"><span class="item_inner"><span class="menu_icon_wrapper"><i class="menu_icon fa-sign-in fa"></i></span><span class="item_text">Mon Compte</span></span><span class="plus"></span></span></a>
                                                     </li>
                                                 </ul>
                                             </nav>
@@ -570,7 +572,7 @@
                                     <div class="mkdf-position-center">
                                         <div class="mkdf-position-center-inner">
                                             <div class="mkdf-mobile-logo-wrapper"> 
-                                                <a href="/" style="height: 24px"> 
+                                                <a href="<?php echo esc_url(home_url('/')); ?>" style="height: 24px"> 
                                                     <img height="48" width="398" src="<?php echo get_template_directory_uri(); ?>/assets/images/realfollowers.png" alt="<?php bloginfo('name'); ?>">
                                                 </a>
                                             </div>
@@ -588,44 +590,46 @@
                             <div class="mkdf-grid">
                                 <ul id="menu-main-menu-4">
                                     <li id="mobile-menu-item-3414" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children has_sub">
-                                        <a href="#"><span>Facebook</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
+                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span>Facebook</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
                                         <ul class="sub_menu">
                                             <li id="mobile-menu-item-3427" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children has_sub">
-                                                <a href="#"><span>POUR PAGE</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
+                                                <a href="<?php echo esc_url(home_url('/')); ?>"><span>POUR PAGE</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
                                                 <ul class="sub_menu">
                                                     <li id="mobile-menu-item-3642" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                        <a href="/acheter-des-fans-facebook/"><span>Fans Réels &amp; Actifs</span></a>
+                                                        <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook/')); ?>"><span>Fans Réels &amp; Actifs</span></a>
                                                     </li>
                                                     <li id="mobile-menu-item-4712" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                        <a href="/acheter-des-fans-facebook-francais/"><span>Fans 100% Français</span></a></li>
+                                                        <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook-francais/')); ?>"><span>Fans 100% Français</span></a>
+                                                    </li>
                                                     <li id="mobile-menu-item-4711" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                        <a href="/acheter-des-fans-facebook-europeens/"><span>Fans 100% Européens</span></a></li>
+                                                        <a href="<?php echo esc_url(home_url('/acheter-des-fans-facebook-europeens/')); ?>"><span>Fans 100% Européens</span></a>
+                                                    </li>
                                                     <li id="mobile-menu-item-4352" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                        <a href="/acheter-des-revues-facebook-5-etoiles/"><span>Notes 5 Etoiles</span></a>
+                                                        <a href="<?php echo esc_url(home_url('/acheter-des-revues-facebook-5-etoiles/')); ?>"><span>Notes 5 Etoiles</span></a>
                                                     </li>
                                                 </ul>
                                             </li>
 
                                             <li id="mobile-menu-item-3429" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children has_sub">
-                                                <a href="#"><span>PHOTO/POST/VIDEO</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
+                                                <a href="<?php echo esc_url(home_url('/')); ?>"><span>PHOTO/POST/VIDEO</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
                                                 <ul class="sub_menu">
                                                     <li id="mobile-menu-item-4354" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                        <a href="/acheter-des-likes-facebook/"><span>Likes Réels</span></a>
+                                                        <a href="<?php echo esc_url(home_url('/acheter-des-likes-facebook/')); ?>"><span>Likes Réels</span></a>
                                                     </li>
                                                     <li id="mobile-menu-item-4359" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                        <a href="/acheter-des-vues-facebook/"><span>Vues Vidéo (Réels)</span></a>
+                                                        <a href="<?php echo esc_url(home_url('/acheter-des-vues-facebook/')); ?>"><span>Vues Vidéo (Réels)</span></a>
                                                     </li>
                                                     <li id="mobile-menu-item-4357" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                        <a href="/acheter-des-partages-facebook/"><span>Partage (Réels)</span></a>
+                                                        <a href="<?php echo esc_url(home_url('/acheter-des-partages-facebook/')); ?>"><span>Partage (Réels)</span></a>
                                                     </li>
                                                 </ul>
                                             </li>
 
                                             <li id="mobile-menu-item-3436" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children has_sub">
-                                                <a href="#"><span>POUR SITE INTERNET</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
+                                                <a href="<?php echo esc_url(home_url('/')); ?>"><span>POUR SITE INTERNET</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
                                                 <ul class="sub_menu">
                                                     <li id="mobile-menu-item-4350" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                        <a href="/acheter-likes-facebook-site/"><span>Likes (Compteur pour Site)</span></a>
+                                                        <a href="<?php echo esc_url(home_url('/acheter-likes-facebook-site/')); ?>"><span>Likes (Compteur pour Site)</span></a>
                                                     </li>
                                                 </ul>
                                             </li>
@@ -633,61 +637,61 @@
                                     </li>
 
                                     <li id="mobile-menu-item-3415" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children has_sub">
-                                        <a href="#"><span>Twitter</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
+                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span>Twitter</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
                                         <ul class="sub_menu">
                                             <li id="mobile-menu-item-4360" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-followers-twitter/"><span>Followers</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-followers-twitter/')); ?>"><span>Followers</span></a>
                                             </li>
                                             <li id="mobile-menu-item-4361" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-retweets-twitter/"><span>Retweets</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-retweets-twitter/')); ?>"><span>Retweets</span></a>
                                             </li>
                                             <li id="mobile-menu-item-4362" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-likes-twitter/"><span>Likes</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-likes-twitter/')); ?>"><span>Likes</span></a>
                                             </li>
                                         </ul>
                                     </li>
 
                                     <li id="mobile-menu-item-3416" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children has_sub">
-                                        <a href="#"><span>Instagram</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
+                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span>Instagram</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
                                         <ul class="sub_menu">
                                             <li id="mobile-menu-item-4364" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-followers-instagram/"><span>Followers</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-followers-instagram/')); ?>"><span>Followers</span></a>
                                             </li>
                                             <li id="mobile-menu-item-4365" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-likes-instagram/"><span>Likes</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-likes-instagram/')); ?>"><span>Likes</span></a>
                                             </li>
                                             <li id="mobile-menu-item-4367" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-commentaires-instagram/"><span>Commentaires</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-commentaires-instagram/')); ?>"><span>Commentaires</span></a>
                                             </li>
                                         </ul>
                                     </li>
 
                                     <li id="mobile-menu-item-3417" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children has_sub">
-                                        <a href="#"><span>Youtube</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
+                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span>Youtube</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
                                         <ul class="sub_menu">
                                             <li id="mobile-menu-item-4374" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-vues-youtube/"><span>Vues</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-vues-youtube/')); ?>"><span>Vues</span></a>
                                             </li>
                                             <li id="mobile-menu-item-4372" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-likes-youtube/"><span>Likes</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-likes-youtube/')); ?>"><span>Likes</span></a>
                                             </li>
                                             <li id="mobile-menu-item-4371" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-abonnes-youtube/"><span>Abonnés</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-abonnes-youtube/')); ?>"><span>Abonnés</span></a>
                                             </li>
                                         </ul>
                                     </li>
 
                                     <li id="mobile-menu-item-3419" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children has_sub">
-                                        <a href="#"><span>Vimeo</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
+                                        <a href="<?php echo esc_url(home_url('/')); ?>"><span>Vimeo</span></a><span class="mobile_arrow"><i class="mkdf-sub-arrow fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span>
                                         <ul class="sub_menu">
                                             <li id="mobile-menu-item-4375" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                                <a href="/acheter-des-vues-vimeo/"><span>Vues</span></a>
+                                                <a href="<?php echo esc_url(home_url('/acheter-des-vues-vimeo/')); ?>"><span>Vues</span></a>
                                             </li>
                                         </ul>
                                     </li>
 
                                     <li id="mobile-menu-item-3412" class="menu-item menu-item-type-post_type menu-item-object-page">
-                                        <a href="/my-account/"><span>Mon Compte</span></a>
+                                        <a href="<?php echo esc_url(home_url('/my-account/')); ?>"><span>Mon Compte</span></a>
                                     </li>
                                 </ul>
                             </div>
