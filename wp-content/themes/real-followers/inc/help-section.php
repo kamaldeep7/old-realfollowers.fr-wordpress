@@ -36,14 +36,14 @@ function real_followers_register_help_section() {
                           </div>
                           <div class="vc_empty_space" style="height: 35px"><span class="vc_empty_space_inner"></span>
                           </div>
-                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny">
-                            <div class="mkdf-iwt-icon-holder"> <span class="mkdf-iwt-icon-holder-inner"> <img
+                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny mkdf-iwt-icon-tiny-help">
+                            <div class="mkdf-iwt-icon-holder mkdf-iwt-icon-holder-help"> <span class="mkdf-iwt-icon-holder-inner"> <img
                                   width="128" height="128"
                                   src="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_actress.png')) . '"
                                   class="attachment-full size-full" alt="acheter des followers twitter"
                                   srcset="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_actress.png')) . ' 128w, ' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_actress-96x96.png')) . ' 96w"
                                   sizes="(max-width: 128px) 100vw, 128px"> </span></div>
-                            <div class="mkdf-iwt-content-holder" style="padding-left: 175px">
+                            <div class="mkdf-iwt-content-holder mkdf-iwt-content-holder-help">
                               <div class="mkdf-iwt-title-holder">
                                 <h4 style="font-weight: 100">Acteur et Actrice</h4>
                               </div>
@@ -54,16 +54,16 @@ function real_followers_register_help_section() {
                               </div>
                             </div>
                           </div>
-                          <div class="vc_empty_space" style="height: 10px"><span class="vc_empty_space_inner"></span>
+                          <div class="vc_empty_space" style="height: 20px"><span class="vc_empty_space_inner"></span>
                           </div>
-                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny">
-                            <div class="mkdf-iwt-icon-holder"> <span class="mkdf-iwt-icon-holder-inner"> <img
+                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny mkdf-iwt-icon-tiny-help">
+                            <div class="mkdf-iwt-icon-holder mkdf-iwt-icon-holder-help"> <span class="mkdf-iwt-icon-holder-inner"> <img
                                   width="128" height="128"
                                   src="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_model.png')) . '"
                                   class="attachment-full size-full" alt="acheter des followers instagram"
                                   srcset="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_model.png')) . ' 128w, ' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_model-96x96.png')) . ' 96w"
                                   sizes="(max-width: 128px) 100vw, 128px"> </span></div>
-                            <div class="mkdf-iwt-content-holder" style="padding-left: 175px">
+                            <div class="mkdf-iwt-content-holder mkdf-iwt-content-holder-help">
                               <div class="mkdf-iwt-title-holder">
                                 <h4 style="font-weight: 100">Modèles (Mode / Fitness / Print Modèles)</h4>
                               </div>
@@ -74,16 +74,16 @@ function real_followers_register_help_section() {
                               </div>
                             </div>
                           </div>
-                          <div class="vc_empty_space" style="height: 10px"><span class="vc_empty_space_inner"></span>
+                          <div class="vc_empty_space" style="height: 20px"><span class="vc_empty_space_inner"></span>
                           </div>
-                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny">
-                            <div class="mkdf-iwt-icon-holder"> <span class="mkdf-iwt-icon-holder-inner"> <img
+                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny mkdf-iwt-icon-tiny-help">
+                            <div class="mkdf-iwt-icon-holder mkdf-iwt-icon-holder-help"> <span class="mkdf-iwt-icon-holder-inner"> <img
                                   width="128" height="128"
                                   src="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_singing.png')) . '
                                   class="attachment-full size-full" alt="acheter des vues youtube"
                                   srcset="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_singing.png')) . ' 128w, ' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_singing-96x96.png')) . ' 96w"
                                   sizes="(max-width: 128px) 100vw, 128px"> </span></div>
-                            <div class="mkdf-iwt-content-holder" style="padding-left: 175px">
+                            <div class="mkdf-iwt-content-holder mkdf-iwt-content-holder-help">
                               <div class="mkdf-iwt-title-holder">
                                 <h4 style="font-weight: 100">Chanteurs, Producteurs, DJ\'s</h4>
                               </div>
@@ -94,16 +94,16 @@ function real_followers_register_help_section() {
                               </div>
                             </div>
                           </div>
-                          <div class="vc_empty_space" style="height: 34px"><span class="vc_empty_space_inner"></span>
+                          <div class="vc_empty_space" style="height: 20px"><span class="vc_empty_space_inner"></span>
                           </div>
-                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny">
-                            <div class="mkdf-iwt-icon-holder"> <span class="mkdf-iwt-icon-holder-inner"> <img
+                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny mkdf-iwt-icon-tiny-help">
+                            <div class="mkdf-iwt-icon-holder mkdf-iwt-icon-holder-help"> <span class="mkdf-iwt-icon-holder-inner"> <img
                                   width="128" height="128"
                                   src="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_businessman.png')) . '
                                   class="attachment-full size-full" alt="acheter des likes facebook"
                                   srcset="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_businessman.png')) . ' 128w, ' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_businessman-96x96.png')) . ' 96w"
                                   sizes="(max-width: 128px) 100vw, 128px"> </span></div>
-                            <div class="mkdf-iwt-content-holder" style="padding-left: 175px">
+                            <div class="mkdf-iwt-content-holder mkdf-iwt-content-holder-help">
                               <div class="mkdf-iwt-title-holder">
                                 <h4 style="font-weight: 100">Petites et moyennes entreprises</h4>
                               </div>
@@ -116,14 +116,14 @@ function real_followers_register_help_section() {
                           </div>
                           <div class="vc_empty_space" style="height: 20px"><span class="vc_empty_space_inner"></span>
                           </div>
-                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny">
-                            <div class="mkdf-iwt-icon-holder"> <span class="mkdf-iwt-icon-holder-inner"> <img
+                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny mkdf-iwt-icon-tiny-help">
+                            <div class="mkdf-iwt-icon-holder mkdf-iwt-icon-holder-help"> <span class="mkdf-iwt-icon-holder-inner"> <img
                                   width="128" height="128"
                                   src="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_youtube.png')) . '
                                   class="attachment-full size-full" alt="acheter des abonnés youtube"
                                   srcset="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_youtube.png')) . ' 128w, ' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_youtube-96x96.png')) . ' 96w"
                                   sizes="(max-width: 128px) 100vw, 128px"> </span></div>
-                            <div class="mkdf-iwt-content-holder" style="padding-left: 175px">
+                            <div class="mkdf-iwt-content-holder mkdf-iwt-content-holder-help">
                               <div class="mkdf-iwt-title-holder">
                                 <h4 style="font-weight: 100">Célébrités YouTube (Vidéo blogueur / Gamers / Pranksters)
                                 </h4>
@@ -135,16 +135,16 @@ function real_followers_register_help_section() {
                               </div>
                             </div>
                           </div>
-                          <div class="vc_empty_space" style="height: 34px"><span class="vc_empty_space_inner"></span>
+                          <div class="vc_empty_space" style="height: 20px"><span class="vc_empty_space_inner"></span>
                           </div>
-                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny">
-                            <div class="mkdf-iwt-icon-holder"> <span class="mkdf-iwt-icon-holder-inner"> <img
+                          <div class="mkdf-iwt clearfix mkdf-iwt-icon-left mkdf-iwt-icon-tiny mkdf-iwt-icon-tiny-help">
+                            <div class="mkdf-iwt-icon-holder mkdf-iwt-icon-holder-help"> <span class="mkdf-iwt-icon-holder-inner"> <img
                                   width="128" height="128"
                                   src="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_politcal.png')) . '
                                   class="attachment-full size-full" alt="acheter des followers twitter"
                                   srcset="' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_politcal.png')) . ' 128w, ' . esc_url(get_theme_file_uri('/assets/images/get_easy_likes_politcal-96x96.png')) . ' 96w"
                                   sizes="(max-width: 128px) 100vw, 128px"> </span></div>
-                            <div class="mkdf-iwt-content-holder" style="padding-left: 175px">
+                            <div class="mkdf-iwt-content-holder mkdf-iwt-content-holder-help">
                               <div class="mkdf-iwt-title-holder">
                                 <h4 style="font-weight: 100">Politiciens</h4>
                               </div>

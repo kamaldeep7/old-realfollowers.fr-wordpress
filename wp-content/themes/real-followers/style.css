@@ -3898,3 +3898,20 @@ playback timings (ms):
   PetaboxLoader3.resolve: 251.53 (2)
   load_resource: 217.732
 */
+
+
+.mkdf-iwt-content-holder-help {
+  padding-left: 175px !important;
+}
+@media (max-width: 600px) {
+  .mkdf-iwt-icon-tiny-help {
+    display: flex;
+    flex-direction: column;
+  }
+  .mkdf-iwt-icon-holder-help {
+    margin-bottom: 0;
+  }
+  .mkdf-iwt-content-holder-help {
+    padding-left: 0 !important;
+  }
+}
