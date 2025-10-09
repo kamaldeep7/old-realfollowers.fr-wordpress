@@ -9,7 +9,7 @@
 // Enqueue frontend styles
 function real_followers_enqueue_social_media_section_styles() {
   wp_enqueue_style(
-      'real-followers-hero',
+      'real-followers-social-media-section',
       get_theme_file_uri('assets/css/social-media-section.css'),
       array(),
       filemtime(get_theme_file_path('assets/css/social-media-section.css'))

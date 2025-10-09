@@ -1,0 +1,95 @@
+# Environment variables
+.env
+
+# WordPress core
+wp-config.php
+wp-config-local.php
+
+# Logs
+debug.log
+*.log
+
+# Dependencies
+node_modules/
+vendor/
+
+# Uploads
+wp-content/uploads/
+
+# Environment specific files
+.env.*
+!.env.example
+
+# IDE specific files
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Local development
+*.local
+*.dev
+
+# Database backups
+*.sql
+*.sql.gz
+*.tar.gz
+
+# Debug
+/debug/
+
+# Temp files
+*.swp
+*.swo
+*~
+
+# WordPress core
+wp-config-sample.php
+wp-content/advanced-cache.php
+wp-content/backup-db/
+wp-content/backups/
+wp-content/blogs.dir/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/wp-cache-config.php
+wp-content/object-cache.php
+wp-content/wp-cache-config.php
+wp-content/backup-db/
+wp-content/backups/
+wp-content/backupwordpress-*/backups/*
+wp-content/updraft/*
+
+# Dependency directories
+bower_components/
+
+# WordPress Multisite
+wp-content/uploads/sites/*/backup-*
+wp-content/uploads/sites/*/backups-*
+wp-content/blogs.dir/*/files/*
+
+# Ignore the uploads directory but keep the .gitkeep file
+!wp-content/uploads/.gitkeep
+
+# Ignore specific files in the root directory
+/php.ini
+/php.ini.sample
+/error_log
+
+# Ignore wp-content/advanced-cache.php
+wp-content/advanced-cache.php
+
+# Ignore wp-content/wp-cache-config.php
+wp-content/wp-cache-config.php
+
+# Ignore wp-content/object-cache.php
+wp-content/object-cache.php

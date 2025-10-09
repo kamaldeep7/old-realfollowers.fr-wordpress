@@ -19,23 +19,50 @@
  */
 
 // ** Database settings - You can get this info from your web host ** //
+
+// Load environment variables
+$env = [];
+if (file_exists(__DIR__ . '/.env')) {
+    $lines = file(__DIR__ . '/.env', FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+    foreach ($lines as $line) {
+        // Skip comments
+        if (strpos(trim($line), '#') === 0) {
+            continue;
+        }
+        
+        // Split the line by the first equals sign
+        if (strpos($line, '=') !== false) {
+            list($name, $value) = explode('=', $line, 2);
+            $name = trim($name);
+            $value = trim($value, " \t\n\r\0\x0B'\"");
+            $env[$name] = $value;
+            
+            // Also set in environment for compatibility
+            putenv("$name=$value");
+            $_ENV[$name] = $value;
+            $_SERVER[$name] = $value;
+        }
+    }
+}
+
+// ** Database settings - Using direct values from .env ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'old-realfollowers-wordpress' );
+define('DB_NAME', $env['DB_NAME'] ?? 'old-realfollowers-wordpress');
 
 /** Database username */
-define( 'DB_USER', 'root' );
+define('DB_USER', $env['DB_USER'] ?? 'root');
 
 /** Database password */
-define( 'DB_PASSWORD', 'QWER$4qwer' );
+define('DB_PASSWORD', $env['DB_PASSWORD'] ?? 'QWER$4qwer');
 
 /** Database hostname */
-define( 'DB_HOST', 'localhost' );
+define('DB_HOST', $env['DB_HOST'] ?? 'localhost');
 
 /** Database charset to use in creating database tables. */
-define( 'DB_CHARSET', 'utf8mb4' );
+define('DB_CHARSET', $env['DB_CHARSET'] ?? 'utf8mb4');
 
 /** The database collate type. Don't change this if in doubt. */
-define( 'DB_COLLATE', '' );
+define('DB_COLLATE', $env['DB_COLLATE'] ?? '');
 
 /**#@+
  * Authentication unique keys and salts.
@@ -48,14 +75,14 @@ define( 'DB_COLLATE', '' );
  *
  * @since 2.6.0
  */
-define( 'AUTH_KEY',         '[>!CLq8P2&u|Mk%H|1Rw5Ow!e{!jf2|tnkg,,vODL&,1tDS&>.y?OTJ&eM}cXQ=z' );
-define( 'SECURE_AUTH_KEY',  '0f%.j3u[db+x:w.q9CI, z)-V%Q*tn%})QbjNs;94F>b)y4$M>?j*f!tf^R3`46*' );
-define( 'LOGGED_IN_KEY',    '4v#AxiTnl]N11C/DGd&(O#j.iAp+n)OaKB8TR##C&<:q^Cp;<1vM3s fT_++qex}' );
-define( 'NONCE_KEY',        'B(eaQX=X#<f4-h^^3KPIb~F~-evsUDA>|$#caiCmYNh+ID;%mV(F^{|e!%,yc/F+' );
-define( 'AUTH_SALT',        '/X1<][!`-2biHR%Y_Txe3{GP1I]4XPz?{A(WcH[LqSv {O1/n0im/B{n38[<-f V' );
-define( 'SECURE_AUTH_SALT', 'wL@xDN-+Zu0c{+ Fu(EmPw[yPHJ1|Oydfo%~4u1@^J9l8~F561Su]%_tWDH@JO`%' );
-define( 'LOGGED_IN_SALT',   'ey0?^C/z&@<C(p?d9.%6JC<W[|~QP=5Cy^*svMd}wRNIIJV BmXDq.fL#iA-c<3#' );
-define( 'NONCE_SALT',       'v<9xktuj(qcVc)jy5UU6F)g^]D2JA*-Al=xa9Xy?tTYe(@1T[=Mqt6*Mmiw;3AIA' );
+define('AUTH_KEY', $env['AUTH_KEY'] ?? '');
+define('SECURE_AUTH_KEY', $env['SECURE_AUTH_KEY'] ?? '');
+define('LOGGED_IN_KEY', $env['LOGGED_IN_KEY'] ?? '');
+define('NONCE_KEY', $env['NONCE_KEY'] ?? '');
+define('AUTH_SALT', $env['AUTH_SALT'] ?? '');
+define('SECURE_AUTH_SALT', $env['SECURE_AUTH_SALT'] ?? '');
+define('LOGGED_IN_SALT', $env['LOGGED_IN_SALT'] ?? '');
+define('NONCE_SALT', $env['NONCE_SALT'] ?? '');
 
 /**#@-*/
 
@@ -71,7 +98,7 @@ define( 'NONCE_SALT',       'v<9xktuj(qcVc)jy5UU6F)g^]D2JA*-Al=xa9Xy?tTYe(@1T[=M
  *
  * @link https://developer.wordpress.org/advanced-administration/wordpress/wp-config/#table-prefix
  */
-$table_prefix = 'wp_';
+$table_prefix = $env['DB_PREFIX'] ?? 'wp_';
 
 /**
  * For developers: WordPress debugging mode.
@@ -86,16 +113,16 @@ $table_prefix = 'wp_';
  * @link https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/
  */
 
-define( 'WP_DEBUG', true );
-define( 'WP_DEBUG_LOG', true );
-define( 'WP_DEBUG_DISPLAY', true );
+define('WP_DEBUG', isset($env['WP_DEBUG']) ? filter_var($env['WP_DEBUG'], FILTER_VALIDATE_BOOLEAN) : false);
+define('WP_DEBUG_LOG', isset($env['WP_DEBUG_LOG']) ? filter_var($env['WP_DEBUG_LOG'], FILTER_VALIDATE_BOOLEAN) : false);
+define('WP_DEBUG_DISPLAY', isset($env['WP_DEBUG_DISPLAY']) ? filter_var($env['WP_DEBUG_DISPLAY'], FILTER_VALIDATE_BOOLEAN) : false);
 @ini_set( 'display_errors', 0 );
 
 /* That's all, stop editing! Happy publishing. */
 
 /** Absolute path to the WordPress directory. */
 if ( ! defined( 'ABSPATH' ) ) {
-	define( 'ABSPATH', __DIR__ . '/' );
+    define( 'ABSPATH', __DIR__ . '/' );
 }
 
 /** Sets up WordPress vars and included files. */
