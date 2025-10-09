@@ -92,8 +92,8 @@ function real_followers_scripts() {
     wp_enqueue_style('real-followers-main', get_template_directory_uri() . '/style.css', array(), '1.0.0');
 
     // Enqueue JavaScript files
-    wp_enqueue_script('ru7j_1', get_template_directory_uri() . '/assets/js/ru7j_1.js', array('jquery'), '1.0.0', true);
-    wp_enqueue_script('ru7j_2', get_template_directory_uri() . '/assets/js/ru7j_2.js', array('jquery'), '1.0.0', true);
-    wp_enqueue_script('ru7j_3', get_template_directory_uri() . '/assets/js/ru7j_3.js', array('jquery'), '1.0.0', true);
+    wp_enqueue_script('ru7j_1', get_template_directory_uri() . '/assets/js/ru7j_1.js', array('jquery'), '1.0.0', false);
+    wp_enqueue_script('ru7j_2', get_template_directory_uri() . '/assets/js/ru7j_2.js', array('jquery'), '1.0.0', false);
+    wp_enqueue_script('ru7j_3', get_template_directory_uri() . '/assets/js/ru7j_3.js', array('jquery'), '1.0.0', false);
 }
 add_action('wp_enqueue_scripts', 'real_followers_scripts');
