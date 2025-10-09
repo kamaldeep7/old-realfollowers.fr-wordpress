@@ -6,11 +6,23 @@
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
-RewriteBase /mysite/
+
+# for local
+# RewriteBase /mysite/
+
+# for production
+RewriteBase /
+
 RewriteRule ^index\.php$ - [L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule . /mysite/index.php [L]
+
+# for local
+# RewriteRule . /mysite/index.php [L]
+
+# for production
+RewriteRule . /index.php [L]
+
 </IfModule>
 
 # END WordPress
